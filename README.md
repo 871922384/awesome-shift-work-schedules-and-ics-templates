@@ -23,7 +23,7 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
-**New in this release / 本次更新**: [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [MCP v1.2.0: 12 tools + 8 datasets](#ai-agent--mcp-integration)
+**New in this release / 本次更新**: [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [11 open-source repositories](#open-source-repositories-in-this-ecosystem--本生态的-11-个开源仓库) · [MCP v1.2.0: 12 tools + 8 datasets](#ai-agent--mcp-integration)
 
 ---
 
@@ -75,6 +75,20 @@ The repository templates are reusable patterns. The **2027 matrix** expands them
 - **Same validator, same guarantees**: files follow the same CRLF, 75-octet folding, balanced `VCALENDAR`/`VEVENT` and unique-`UID` rules enforced by [`scripts/validate_templates.py`](scripts/validate_templates.py).
 
 > Scope: personal and team **schedule planning** only. These calendars record which shift falls on which day and where public holidays overlap; they do not compute pay, overtime or allowances.
+
+## 2027 Monthly Printable Calendars (2,016 Pages)
+
+Wave-18 adds a month-by-month printable layer on top of the annual matrix: **12 months × 21 shift patterns × 8 languages = 2,016 monthly pages**, plus **96 month-comparison index pages** (12 months × 8 languages). Each page is a print-ready month grid for one pattern, with the same dated shifts and holiday overlay as the annual `.ics`.
+
+Wave-18 在全年矩阵之上增加逐月可打印层：**12 月 × 21 班制 × 8 语种 = 2,016 个月度页面**，另有 **96 个月度对比索引页**（12 月 × 8 语种）。每页是单一班制的可打印月历，班次日期与节假日叠加口径和年度 `.ics` 一致。
+
+| Entry Point | Example | Coverage |
+| --- | --- | --- |
+| Monthly calendars | [/calendars-2027/month/2027-01/](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) | January 2027, all patterns and languages; change the month segment for the other 11 months |
+
+**Site total**: the shift site now publishes **4,846 pages** = 2,016 annual matrix + 2,016 monthly pattern pages + 96 country indexes + 192 career guides + 8 career indexes + 56 career categories + 366 retained legacy tool pages + 96 month-comparison indexes.
+
+**站点合计**：倒班站现为 **4,846 页** = 2,016 年度矩阵 + 2,016 逐月班制页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引。
 
 ## Country Index Pages (96)
 
@@ -141,9 +155,25 @@ npx -y github:871922384/jikeyan-research-mcp
 - **Deterministic output**: the tool returns the cycle map plus the `.ics` body, so a caller can diff two calendars instead of trusting prose.
 - **Scope is encoded, not implied**: the agent manifest states that the data is for scheduling only and must not be presented as payroll or staffing automation.
 
-**Related repositories / 相关仓库**:
-[`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) — free clinical research tools, 7,500 open-access journals, a 968-page 8-language glossary, 400 biostatistics guides and reporting checklists.
-[`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) — downloadable `.csv` templates for both research projects and shift rotations.
+### Open-source repositories in this ecosystem / 本生态的 11 个开源仓库
+
+All repositories are public, free to use without an account, and state their own scope. The four live sites publish **129,536 indexable URLs across 8 languages**; the shift site alone is **4,846 pages**.
+
+以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **129,536 条 8 语种可索引 URL**；倒班站单独 **4,846 页**。
+
+| Repository | Version | What it provides |
+| --- | --- | --- |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.2.0` | 12 no-auth MCP tools and 8 CC-BY-4.0 datasets, including `generate_shift_cycle` and `get_2027_holiday_shift_calendar` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.0.0` | 5 cross-platform agent skills; `npx skills add 871922384/jikeyan-agent-skills` |
+| [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical OA journals across 41 subjects |
+| [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade figure types: zero-dependency Python SVG CLI plus 12 R and 12 Python templates |
+| [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference |
+| [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) | `v1.0.0` | 6 reporting standards, 204 bilingual checklist items, 49 statistical rules, 120 terms |
+| [`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli) | `v1.0.0` | Zero-dependency DOI / PMID / PMCID lookup, BibTeX and RIS export, lawful OA search |
+| [`global-shift-calendars-2027-ics`](https://github.com/871922384/global-shift-calendars-2027-ics) | `v1.0.0` | 273 RFC 5545 2027 `.ics` calendars: 12 countries × 21 patterns plus 21 generic calendars, 24 career guides |
+| [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | Free clinical research tools, 7,500 OA journals, a 968-page 8-language glossary, 400 biostatistics guides and checklists |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 4,846-page 2027 calendar matrix, country indexes and career guides |
+| [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable `.csv` templates for both research projects and shift rotations |
 
 ---
 
