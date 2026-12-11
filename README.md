@@ -23,6 +23,8 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
+**New in this release / 本次更新**: [2027 8-language printable `.ics` shift calendars (176 pages)](#2027-global-8-language-printable--rfc-5545-ics-shift-calendars-176-pages) · [12-country 2027 holiday × shift overlap calendars (156 pages)](#12-country-2027-public-holiday--shift-overlap-ics-calendars-156-pages) · [AI agent & MCP integration](#ai-agent--mcp-integration)
+
 ---
 
 ## Included CSV & ICS Templates
@@ -47,6 +49,90 @@ You can run the included zero-dependency Python 3 validator to verify CSV schema
 ```bash
 python3 scripts/validate_templates.py
 ```
+
+---
+
+## 2027 Global 8-Language Printable & RFC-5545 `.ics` Shift Calendars (176 Pages)
+
+The repository templates are reusable patterns. The **2027 calendar set** is the same patterns expanded into a full year of dated, importable events: **22 shift patterns × 8 languages = 176 pages**, each with a printable month grid and a downloadable RFC 5545 `.ics` file whose `VEVENT`s already carry the correct 2027 dates.
+
+本仓库的 8 套模板是可复用范式；**2027 日历集**把同一批范式展开成整年带日期的可导入事件：22 套倒班范式 × 8 语种 = **176 页**，每页既有可打印月历，也有已写入 2027 正确日期的 RFC 5545 `.ics` 下载。
+
+| Language | 2027 Calendar Hub | Highlights |
+| --- | --- | --- |
+| **中文 (ZH)** | [jipaiban.junshian.cn/calendars-2027/](https://jipaiban.junshian.cn/calendars-2027/) | 四班三倒、ICU 两班倒（白夜休休）、三班倒、做二休二、24/48 消防 |
+| **English (EN)** | [/calendars-2027/en/](https://jipaiban.junshian.cn/calendars-2027/en/) | Panama 2-2-3, DuPont 12h, Pitman, 12h ICU, 24/48 firefighter |
+| **日本語 (JA)** | [/calendars-2027/ja/](https://jipaiban.junshian.cn/calendars-2027/ja/) | 二交代（16 時間夜勤）・三交代（日勤・準夜勤・深夜勤） |
+| **Español (ES)** | [/calendars-2027/es/](https://jipaiban.junshian.cn/calendars-2027/es/) | Turnos 12h, cuarto turno, 12x36, calendario `.ics` anual |
+| **Deutsch (DE)** | [/calendars-2027/de/](https://jipaiban.junshian.cn/calendars-2027/de/) | 3-Schicht-System, 12-Stunden-Dienst, Schichtplan als `.ics` |
+| **한국어 (KO)** | [/calendars-2027/ko/](https://jipaiban.junshian.cn/calendars-2027/ko/) | 3교대, 2교대, 12시간 근무 연간 달력 |
+| **Français (FR)** | [/calendars-2027/fr/](https://jipaiban.junshian.cn/calendars-2027/fr/) | 3x8, gardes 12h, planning annuel `.ics` |
+| **Português (PT)** | [/calendars-2027/pt/](https://jipaiban.junshian.cn/calendars-2027/pt/) | Escala 12x36, plantões 12h, calendário anual `.ics` |
+
+- **Dated, not theoretical**: unlike a pattern table, each 2027 file places every shift on the real weekday it falls on, so a nurse can subscribe on 1 January and see the whole year.
+- **Print + digital from one page**: the printable grid is for the ward noticeboard; the `.ics` is for Apple Calendar, Google Calendar, Outlook and Thunderbird.
+- **Same validator, same guarantees**: files follow the same CRLF, 75-octet folding, balanced `VCALENDAR`/`VEVENT` and unique-`UID` rules enforced by [`scripts/validate_templates.py`](scripts/validate_templates.py).
+- **Language does not change the dates**: all 8 locales publish the identical shift dates, only the labels and explanatory text are translated, so mixed-language teams stay in sync.
+
+> Scope: personal and team **schedule planning** only. These calendars record which shift falls on which day; they do not compute pay, overtime or allowances.
+
+---
+
+## 12-Country 2027 Public Holiday × Shift Overlap `.ics` Calendars (156 Pages)
+
+A shift pattern that ignores public holidays quietly breaks every year. This set overlays each country's **2027 public holidays** onto rotating shift calendars so the overlap days — the ones that need a swap, a double cover or a rest-day adjustment — are visible before the roster is published: **13 pages × 12 countries = 156 pages**.
+
+倒班周期如果忽略法定节假日，每年都会在无声中错位。这组日历把各国 **2027 法定节假日**叠加到轮转班表上，让需要调班、加岗或调整休息的重叠日提前可见：**13 页 × 12 国 = 156 页**。
+
+| Country | Calendar | Country | Calendar |
+| --- | --- | --- | --- |
+| China | [/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) | Brazil | [/calendars-2027/country/brazil/](https://jipaiban.junshian.cn/calendars-2027/country/brazil/) |
+| United States | [/calendars-2027/country/usa/](https://jipaiban.junshian.cn/calendars-2027/country/usa/) | Canada | [/calendars-2027/country/canada/](https://jipaiban.junshian.cn/calendars-2027/country/canada/) |
+| United Kingdom | [/calendars-2027/country/uk/](https://jipaiban.junshian.cn/calendars-2027/country/uk/) | Australia | [/calendars-2027/country/australia/](https://jipaiban.junshian.cn/calendars-2027/country/australia/) |
+| Japan | [/calendars-2027/country/japan/](https://jipaiban.junshian.cn/calendars-2027/country/japan/) | Singapore | [/calendars-2027/country/singapore/](https://jipaiban.junshian.cn/calendars-2027/country/singapore/) |
+| Germany | [/calendars-2027/country/germany/](https://jipaiban.junshian.cn/calendars-2027/country/germany/) | South Korea | [/calendars-2027/country/south-korea/](https://jipaiban.junshian.cn/calendars-2027/country/south-korea/) |
+| France | [/calendars-2027/country/france/](https://jipaiban.junshian.cn/calendars-2027/country/france/) | Spain | [/calendars-2027/country/spain/](https://jipaiban.junshian.cn/calendars-2027/country/spain/) |
+
+- **Holiday layer is separate from the shift layer**: the `.ics` carries holiday events as distinct entries, so you can toggle the holiday calendar on or off without losing your roster.
+- **Built for the swap conversation**: the overlap pages show exactly which public holidays land on a working day and which land on an off day, which is the point where most manual roster errors happen.
+- **Metro holidays included where they change coverage**: regional and city-level holidays that commonly affect staffing are noted per country page.
+- **National rules vary and change**: treat the holiday dates as a planning starting point and confirm against the official gazette for your province, state or municipality.
+
+> **Explicit scope boundary**: these calendars exist **only for shift scheduling and rest-day / make-up-day planning**. They do not compute salary, wages, overtime pay or holiday allowances, and they are not an HR or payroll system.
+
+---
+
+## AI Agent & MCP Integration
+
+The shift library is readable by AI assistants as structured data, so a planning agent can pick a pattern, generate a dated `.ics` and reason about holiday overlap without parsing HTML.
+
+| Surface | Endpoint | What an Agent Gets |
+| --- | --- | --- |
+| **LLM full-text corpus** | [jipaiban.junshian.cn/llms-full.txt](https://jipaiban.junshian.cn/llms-full.txt) | Every pattern, cycle length, shift definition and locale variant in one plain-text file |
+| **Agent manifest** | [/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) | Capabilities, entry points and the scope statement an agent should respect |
+| **Shift template catalog** | [/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) | Machine-readable list of all 21 templates: id, cycle days, shift codes, hours, `.csv` / `.ics` URLs |
+
+**MCP tool**: [`generate_shift_cycle`](https://github.com/871922384/jikeyan-research-mcp) in the MIT-licensed `jikeyan-research-mcp` server turns a pattern, a start date and a team index into a valid RFC 5545 calendar — the same generator that produced the 2027 pages above.
+
+```bash
+npx -y github:871922384/jikeyan-research-mcp
+```
+
+```jsonc
+// tools/call
+{
+  "name": "generate_shift_cycle",
+  "arguments": { "pattern": "panama-2-2-3", "start_date": "2027-01-01", "team": 2 }
+}
+```
+
+- **Why expose it as a tool**: "give me team B's 2027 Panama calendar, skipping the May holidays" is a multi-step reasoning task for an agent and a five-second tool call. No login, no API key.
+- **Deterministic output**: the tool returns the cycle map plus the `.ics` body, so a caller can diff two calendars instead of trusting prose.
+- **Scope is encoded, not implied**: the agent manifest states that the data is for scheduling only and must not be presented as payroll or staffing automation.
+
+**Related repositories / 相关仓库**:
+[`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) — free clinical research tools, 5,000 open-access journals, 400 biostatistics guides and reporting checklists.
+[`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) — downloadable `.csv` templates for both research projects and shift rotations.
 
 ---
 
