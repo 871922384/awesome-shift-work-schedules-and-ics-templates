@@ -23,7 +23,7 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
-**New in this release / 本次更新**: [2027 8-language printable `.ics` shift calendars (176 pages)](#2027-global-8-language-printable--rfc-5545-ics-shift-calendars-176-pages) · [12-country 2027 holiday × shift overlap calendars (156 pages)](#12-country-2027-public-holiday--shift-overlap-ics-calendars-156-pages) · [AI agent & MCP integration](#ai-agent--mcp-integration)
+**New in this release / 本次更新**: [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [MCP v1.2.0: 12 tools + 8 datasets](#ai-agent--mcp-integration)
 
 ---
 
@@ -52,11 +52,11 @@ python3 scripts/validate_templates.py
 
 ---
 
-## 2027 Global 8-Language Printable & RFC-5545 `.ics` Shift Calendars (176 Pages)
+## 2027 12-Country × 21-Pattern × 8-Language Holiday-Overlap `.ics` Matrix (2,016 Pages)
 
-The repository templates are reusable patterns. The **2027 calendar set** is the same patterns expanded into a full year of dated, importable events: **22 shift patterns × 8 languages = 176 pages**, each with a printable month grid and a downloadable RFC 5545 `.ics` file whose `VEVENT`s already carry the correct 2027 dates.
+The repository templates are reusable patterns. The **2027 matrix** expands them into a full year of dated, importable events: **12 countries × 21 shift patterns × 8 languages = 2,016 pages**, each overlaying that country's 2027 public holidays on a specific rotating pattern, with a printable month grid and a downloadable RFC 5545 `.ics` whose `VEVENT`s already carry the correct 2027 dates.
 
-本仓库的 8 套模板是可复用范式；**2027 日历集**把同一批范式展开成整年带日期的可导入事件：22 套倒班范式 × 8 语种 = **176 页**，每页既有可打印月历，也有已写入 2027 正确日期的 RFC 5545 `.ics` 下载。
+本仓库的 8 套模板是可复用范式；**2027 矩阵**把同一批范式展开成整年带日期的可导入事件：**12 国 × 21 班制 × 8 语种 = 2,016 页**，每页把该国 2027 法定节假日叠加到具体轮转班制上，既有可打印月历，也有已写入 2027 正确日期的 RFC 5545 `.ics` 下载。
 
 | Language | 2027 Calendar Hub | Highlights |
 | --- | --- | --- |
@@ -69,22 +69,18 @@ The repository templates are reusable patterns. The **2027 calendar set** is the
 | **Français (FR)** | [/calendars-2027/fr/](https://jipaiban.junshian.cn/calendars-2027/fr/) | 3x8, gardes 12h, planning annuel `.ics` |
 | **Português (PT)** | [/calendars-2027/pt/](https://jipaiban.junshian.cn/calendars-2027/pt/) | Escala 12x36, plantões 12h, calendário anual `.ics` |
 
-- **Dated, not theoretical**: unlike a pattern table, each 2027 file places every shift on the real weekday it falls on, so a nurse can subscribe on 1 January and see the whole year.
+- **Country and language are both first-class**: a nurse in Brazil can open the `pt` 12x36 calendar with Brazilian holidays; a team in Germany can open the `de` 3-shift calendar with German holidays. The dates differ by country; only labels differ by language.
+- **Dated, not theoretical**: each file places every shift on the real weekday it falls on, so a reader can subscribe on 1 January and see the whole year.
 - **Print + digital from one page**: the printable grid is for the ward noticeboard; the `.ics` is for Apple Calendar, Google Calendar, Outlook and Thunderbird.
 - **Same validator, same guarantees**: files follow the same CRLF, 75-octet folding, balanced `VCALENDAR`/`VEVENT` and unique-`UID` rules enforced by [`scripts/validate_templates.py`](scripts/validate_templates.py).
-- **Language does not change the dates**: all 8 locales publish the identical shift dates, only the labels and explanatory text are translated, so mixed-language teams stay in sync.
 
-> Scope: personal and team **schedule planning** only. These calendars record which shift falls on which day; they do not compute pay, overtime or allowances.
+> Scope: personal and team **schedule planning** only. These calendars record which shift falls on which day and where public holidays overlap; they do not compute pay, overtime or allowances.
 
----
+## Country Index Pages (96)
 
-## 12-Country 2027 Public Holiday × Shift Overlap `.ics` Calendars (156 Pages)
+Each of the 12 countries has a landing page in each of the 8 languages: **12 × 8 = 96 country index pages**. The index lists every pattern available for that country and links to the dated page and `.ics` download.
 
-A shift pattern that ignores public holidays quietly breaks every year. This set overlays each country's **2027 public holidays** onto rotating shift calendars so the overlap days — the ones that need a swap, a double cover or a rest-day adjustment — are visible before the roster is published: **13 pages × 12 countries = 156 pages**.
-
-倒班周期如果忽略法定节假日，每年都会在无声中错位。这组日历把各国 **2027 法定节假日**叠加到轮转班表上，让需要调班、加岗或调整休息的重叠日提前可见：**13 页 × 12 国 = 156 页**。
-
-| Country | Calendar | Country | Calendar |
+| Country | Index | Country | Index |
 | --- | --- | --- | --- |
 | China | [/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) | Brazil | [/calendars-2027/country/brazil/](https://jipaiban.junshian.cn/calendars-2027/country/brazil/) |
 | United States | [/calendars-2027/country/usa/](https://jipaiban.junshian.cn/calendars-2027/country/usa/) | Canada | [/calendars-2027/country/canada/](https://jipaiban.junshian.cn/calendars-2027/country/canada/) |
@@ -100,6 +96,21 @@ A shift pattern that ignores public holidays quietly breaks every year. This set
 
 > **Explicit scope boundary**: these calendars exist **only for shift scheduling and rest-day / make-up-day planning**. They do not compute salary, wages, overtime pay or holiday allowances, and they are not an HR or payroll system.
 
+## Global Shift-Work Careers Library (256 Pages)
+
+Beyond raw calendars, the site now documents **24 global shift-work occupations** in 8 languages: **24 × 8 = 192 career guides + 8 career index pages + 56 career category pages = 256 pages**. Each guide describes the typical rotation, the rest-day pattern, the holidays that most often collide with shifts, and the calendar template that fits the role.
+
+| Entry Point | Language | Coverage |
+| --- | --- | --- |
+| [jipaiban.junshian.cn/careers/](https://jipaiban.junshian.cn/careers/) | 中文 | 24 类全球倒班职业指南 + 职业索引 + 分类页 |
+| [jipaiban.junshian.cn/en/careers/](https://jipaiban.junshian.cn/en/careers/) | English | The same 24 occupations in English, with index and category pages |
+
+Roles covered include ICU and emergency nursing, ward nursing, midwifery, resident on-call, firefighter and EMS, police shift work, security, air traffic and ground crew, rail and transit operations, long-haul drivers, manufacturing continuous ops, power-plant operations, mining, offshore crews, hospitality, retail, call centres, data-centre operations and other 24/7 roles.
+
+- **Role-first navigation**: readers start from their job, not from a pattern name they have never heard of.
+- **Same scope boundary**: these guides discuss scheduling and rest-day planning only; they do not discuss pay, overtime rules or staffing automation.
+- **Linked to the calendar matrix**: every career guide points at the country-specific 2027 `.ics` pages for its typical patterns.
+
 ---
 
 ## AI Agent & MCP Integration
@@ -112,7 +123,7 @@ The shift library is readable by AI assistants as structured data, so a planning
 | **Agent manifest** | [/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) | Capabilities, entry points and the scope statement an agent should respect |
 | **Shift template catalog** | [/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) | Machine-readable list of all 21 templates: id, cycle days, shift codes, hours, `.csv` / `.ics` URLs |
 
-**MCP tool**: [`generate_shift_cycle`](https://github.com/871922384/jikeyan-research-mcp) in the MIT-licensed `jikeyan-research-mcp` server turns a pattern, a start date and a team index into a valid RFC 5545 calendar — the same generator that produced the 2027 pages above.
+**MCP tool**: [`generate_shift_cycle`](https://github.com/871922384/jikeyan-research-mcp) in the MIT-licensed **`jikeyan-research-mcp` v1.2.0** server turns a pattern, a start date and a team index into a valid RFC 5545 calendar — the same generator that produced the 2027 pages above. v1.2.0 exposes **12 tools and 8 CC-BY-4.0 datasets**, including `get_2027_holiday_shift_calendar` for the 12-country holiday overlay and `lookup_clinical_glossary` for 120 bilingual clinical-research terms.
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -131,7 +142,7 @@ npx -y github:871922384/jikeyan-research-mcp
 - **Scope is encoded, not implied**: the agent manifest states that the data is for scheduling only and must not be presented as payroll or staffing automation.
 
 **Related repositories / 相关仓库**:
-[`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) — free clinical research tools, 5,000 open-access journals, 400 biostatistics guides and reporting checklists.
+[`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) — free clinical research tools, 7,500 open-access journals, a 968-page 8-language glossary, 400 biostatistics guides and reporting checklists.
 [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) — downloadable `.csv` templates for both research projects and shift rotations.
 
 ---
