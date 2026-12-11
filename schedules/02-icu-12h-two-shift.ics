@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Awesome Shift Work Schedules//jipaiban.junshian.cn//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICU 12-Hour Two-Shift (两班倒 白夜休休)
+X-WR-CALDESC:ICU 12-Hour Two-Shift (两班倒 白夜休休) (4-day cycle\, 
+ ~42h/wk avg). Sample starting 2026-12-14. Region: Global / China ICU & Cri
+ tical Care Nursing.
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day01-20261214@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261214T080000
+DTEND:20261214T200000
+SUMMARY:Day Shift 12h (白班)
+DESCRIPTION:Cycle Day 1/4 | Code: D12 | 12h ICU Day Shift | More templates:
+  https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day02-20261215@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261215T200000
+DTEND:20261216T080000
+SUMMARY:Night Shift 12h (夜班)
+DESCRIPTION:Cycle Day 2/4 | Code: N12 | 12h ICU Night Shift (ends next morn
+ ing 08:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day03-20261216@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Post-Night Rest (下夜休)
+DESCRIPTION:Cycle Day 3/4 | Code: OFF | Recovery day after night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day04-20261217@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Rest Day (休)
+DESCRIPTION:Cycle Day 4/4 | Code: OFF | Full day off before next Day shift 
+ | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day05-20261218@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261218T080000
+DTEND:20261218T200000
+SUMMARY:Day Shift 12h (白班)
+DESCRIPTION:Cycle Day 1/4 | Code: D12 | 12h ICU Day Shift | More templates:
+  https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day06-20261219@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261219T200000
+DTEND:20261220T080000
+SUMMARY:Night Shift 12h (夜班)
+DESCRIPTION:Cycle Day 2/4 | Code: N12 | 12h ICU Night Shift (ends next morn
+ ing 08:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day07-20261220@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Post-Night Rest (下夜休)
+DESCRIPTION:Cycle Day 3/4 | Code: OFF | Recovery day after night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day08-20261221@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Rest Day (休)
+DESCRIPTION:Cycle Day 4/4 | Code: OFF | Full day off before next Day shift 
+ | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day09-20261222@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261222T080000
+DTEND:20261222T200000
+SUMMARY:Day Shift 12h (白班)
+DESCRIPTION:Cycle Day 1/4 | Code: D12 | 12h ICU Day Shift | More templates:
+  https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day10-20261223@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261223T200000
+DTEND:20261224T080000
+SUMMARY:Night Shift 12h (夜班)
+DESCRIPTION:Cycle Day 2/4 | Code: N12 | 12h ICU Night Shift (ends next morn
+ ing 08:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day11-20261224@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Post-Night Rest (下夜休)
+DESCRIPTION:Cycle Day 3/4 | Code: OFF | Recovery day after night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day12-20261225@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Rest Day (休)
+DESCRIPTION:Cycle Day 4/4 | Code: OFF | Full day off before next Day shift 
+ | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day13-20261226@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261226T080000
+DTEND:20261226T200000
+SUMMARY:Day Shift 12h (白班)
+DESCRIPTION:Cycle Day 1/4 | Code: D12 | 12h ICU Day Shift | More templates:
+  https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day14-20261227@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261227T200000
+DTEND:20261228T080000
+SUMMARY:Night Shift 12h (夜班)
+DESCRIPTION:Cycle Day 2/4 | Code: N12 | 12h ICU Night Shift (ends next morn
+ ing 08:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day15-20261228@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Post-Night Rest (下夜休)
+DESCRIPTION:Cycle Day 3/4 | Code: OFF | Recovery day after night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day16-20261229@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Rest Day (休)
+DESCRIPTION:Cycle Day 4/4 | Code: OFF | Full day off before next Day shift 
+ | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day17-20261230@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261230T080000
+DTEND:20261230T200000
+SUMMARY:Day Shift 12h (白班)
+DESCRIPTION:Cycle Day 1/4 | Code: D12 | 12h ICU Day Shift | More templates:
+  https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day18-20261231@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261231T200000
+DTEND:20270101T080000
+SUMMARY:Night Shift 12h (夜班)
+DESCRIPTION:Cycle Day 2/4 | Code: N12 | 12h ICU Night Shift (ends next morn
+ ing 08:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day19-20270101@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Post-Night Rest (下夜休)
+DESCRIPTION:Cycle Day 3/4 | Code: OFF | Recovery day after night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day20-20270102@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Rest Day (休)
+DESCRIPTION:Cycle Day 4/4 | Code: OFF | Full day off before next Day shift 
+ | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day21-20270103@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270103T080000
+DTEND:20270103T200000
+SUMMARY:Day Shift 12h (白班)
+DESCRIPTION:Cycle Day 1/4 | Code: D12 | 12h ICU Day Shift | More templates:
+  https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day22-20270104@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270104T200000
+DTEND:20270105T080000
+SUMMARY:Night Shift 12h (夜班)
+DESCRIPTION:Cycle Day 2/4 | Code: N12 | 12h ICU Night Shift (ends next morn
+ ing 08:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day23-20270105@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Post-Night Rest (下夜休)
+DESCRIPTION:Cycle Day 3/4 | Code: OFF | Recovery day after night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day24-20270106@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Rest Day (休)
+DESCRIPTION:Cycle Day 4/4 | Code: OFF | Full day off before next Day shift 
+ | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day25-20270107@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270107T080000
+DTEND:20270107T200000
+SUMMARY:Day Shift 12h (白班)
+DESCRIPTION:Cycle Day 1/4 | Code: D12 | 12h ICU Day Shift | More templates:
+  https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day26-20270108@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270108T200000
+DTEND:20270109T080000
+SUMMARY:Night Shift 12h (夜班)
+DESCRIPTION:Cycle Day 2/4 | Code: N12 | 12h ICU Night Shift (ends next morn
+ ing 08:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day27-20270109@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Post-Night Rest (下夜休)
+DESCRIPTION:Cycle Day 3/4 | Code: OFF | Recovery day after night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:02-icu-12h-two-shift-day28-20270110@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Rest Day (休)
+DESCRIPTION:Cycle Day 4/4 | Code: OFF | Full day off before next Day shift 
+ | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+END:VCALENDAR

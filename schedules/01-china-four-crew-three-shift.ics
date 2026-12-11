@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Awesome Shift Work Schedules//jipaiban.junshian.cn//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:China Four-Crew Three-Shift (四班三倒)
+X-WR-CALDESC:China Four-Crew Three-Shift (四班三倒) (8-day cycle\, ~42h
+ /wk avg). Sample starting 2026-12-14. Region: China (Healthcare\, Energy\,
+  Manufacturing).
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day01-20261214@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261214T080000
+DTEND:20261214T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 1/8 | Code: D | Crew A Day 1/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day02-20261215@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261215T080000
+DTEND:20261215T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 2/8 | Code: D | Crew A Day 2/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day03-20261216@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261216T160000
+DTEND:20261217T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 3/8 | Code: E | Crew A Evening 1/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day04-20261217@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261217T160000
+DTEND:20261218T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 4/8 | Code: E | Crew A Evening 2/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day05-20261218@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261218T000000
+DTEND:20261218T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 5/8 | Code: N | Crew A Night 1/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day06-20261219@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261219T000000
+DTEND:20261219T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 6/8 | Code: N | Crew A Night 2/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day07-20261220@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 7/8 | Code: OFF | Off 1/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day08-20261221@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 8/8 | Code: OFF | Off 2/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day09-20261222@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261222T080000
+DTEND:20261222T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 1/8 | Code: D | Crew A Day 1/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day10-20261223@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261223T080000
+DTEND:20261223T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 2/8 | Code: D | Crew A Day 2/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day11-20261224@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261224T160000
+DTEND:20261225T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 3/8 | Code: E | Crew A Evening 1/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day12-20261225@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261225T160000
+DTEND:20261226T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 4/8 | Code: E | Crew A Evening 2/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day13-20261226@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261226T000000
+DTEND:20261226T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 5/8 | Code: N | Crew A Night 1/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day14-20261227@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261227T000000
+DTEND:20261227T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 6/8 | Code: N | Crew A Night 2/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day15-20261228@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 7/8 | Code: OFF | Off 1/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day16-20261229@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 8/8 | Code: OFF | Off 2/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day17-20261230@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261230T080000
+DTEND:20261230T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 1/8 | Code: D | Crew A Day 1/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day18-20261231@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261231T080000
+DTEND:20261231T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 2/8 | Code: D | Crew A Day 2/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day19-20270101@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270101T160000
+DTEND:20270102T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 3/8 | Code: E | Crew A Evening 1/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day20-20270102@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270102T160000
+DTEND:20270103T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 4/8 | Code: E | Crew A Evening 2/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day21-20270103@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270103T000000
+DTEND:20270103T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 5/8 | Code: N | Crew A Night 1/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day22-20270104@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270104T000000
+DTEND:20270104T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 6/8 | Code: N | Crew A Night 2/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day23-20270105@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 7/8 | Code: OFF | Off 1/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day24-20270106@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 8/8 | Code: OFF | Off 2/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day25-20270107@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270107T080000
+DTEND:20270107T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 1/8 | Code: D | Crew A Day 1/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day26-20270108@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270108T080000
+DTEND:20270108T160000
+SUMMARY:Day Shift (白班)
+DESCRIPTION:Cycle Day 2/8 | Code: D | Crew A Day 2/2 | More templates: http
+ s://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day27-20270109@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270109T160000
+DTEND:20270110T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 3/8 | Code: E | Crew A Evening 1/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day28-20270110@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270110T160000
+DTEND:20270111T000000
+SUMMARY:Evening Shift (中班/小夜)
+DESCRIPTION:Cycle Day 4/8 | Code: E | Crew A Evening 2/2 | More templates: 
+ https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,E
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day29-20270111@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270111T000000
+DTEND:20270111T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 5/8 | Code: N | Crew A Night 1/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day30-20270112@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270112T000000
+DTEND:20270112T080000
+SUMMARY:Night Shift (夜班/大夜)
+DESCRIPTION:Cycle Day 6/8 | Code: N | Crew A Night 2/2 | More templates: ht
+ tps://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day31-20270113@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 7/8 | Code: OFF | Off 1/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:01-china-four-crew-three-shift-day32-20270114@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Rest Day (休息)
+DESCRIPTION:Cycle Day 8/8 | Code: OFF | Off 2/2 | More templates: https://j
+ ipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+END:VCALENDAR

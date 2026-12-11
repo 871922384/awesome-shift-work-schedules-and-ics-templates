@@ -1,0 +1,296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Awesome Shift Work Schedules//jipaiban.junshian.cn//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Japan Nursing Two-Shift & Three-Shift (日本二交代・三
+ 交代)
+X-WR-CALDESC:Japan Nursing Two-Shift & Three-Shift (日本二交代・三
+ 交代) (14-day cycle\, ~40h/wk avg). Sample starting 2026-12-14. Region: 
+ Japan Hospital Nursing (Week 1: 二交代 2-Shift\; Week 2: 三交代 3-Sh
+ ift reference).
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day01-20261214@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261214T083000
+DTEND:20261214T170000
+SUMMARY:日勤 (Day Shift - 二交代)
+DESCRIPTION:Cycle Day 1/14 | Code: DAY | Nikoutai: Standard day shift (incl
+ udes 30m break) | More templates: https://jipaiban.junshian.cn/en/template
+ s/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day02-20261215@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261215T083000
+DTEND:20261215T170000
+SUMMARY:日勤 (Day Shift - 二交代)
+DESCRIPTION:Cycle Day 2/14 | Code: DAY | Nikoutai: Standard day shift | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day03-20261216@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261216T163000
+DTEND:20261217T090000
+SUMMARY:夜勤 (16h Night Shift - 二交代)
+DESCRIPTION:Cycle Day 3/14 | Code: NIGHT16 | Nikoutai: Overnight shift endi
+ ng 09:00 next day | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,NIGHT16
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day04-20261217@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:夜勤明け (Post-Night Off)
+DESCRIPTION:Cycle Day 4/14 | Code: AKE | Nikoutai: Morning release after 16
+ h night | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,AKE
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day05-20261218@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 5/14 | Code: OFF | Nikoutai: Scheduled rest day | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day06-20261219@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261219T083000
+DTEND:20261219T170000
+SUMMARY:日勤 (Day Shift - 二交代)
+DESCRIPTION:Cycle Day 6/14 | Code: DAY | Nikoutai: Standard day shift | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day07-20261220@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 7/14 | Code: OFF | Nikoutai: Scheduled rest day | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day08-20261221@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261221T083000
+DTEND:20261221T170000
+SUMMARY:日勤 (Day Shift - 三交代)
+DESCRIPTION:Cycle Day 8/14 | Code: DAY | Sankoutai: Day shift | More templa
+ tes: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day09-20261222@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261222T163000
+DTEND:20261223T010000
+SUMMARY:準夜勤 (Evening Shift - 三交代)
+DESCRIPTION:Cycle Day 9/14 | Code: SEMI | Sankoutai: Semi-night shift (16:3
+ 0-01:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,SEMI
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day10-20261223@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261223T163000
+DTEND:20261224T010000
+SUMMARY:準夜勤 (Evening Shift - 三交代)
+DESCRIPTION:Cycle Day 10/14 | Code: SEMI | Sankoutai: Semi-night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,SEMI
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day11-20261224@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 11/14 | Code: OFF | Sankoutai: Rest day | More templa
+ tes: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day12-20261225@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261225T003000
+DTEND:20261225T090000
+SUMMARY:深夜勤 (Late Night Shift - 三交代)
+DESCRIPTION:Cycle Day 12/14 | Code: DEEP | Sankoutai: Deep-night shift (00:
+ 30-09:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DEEP
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day13-20261226@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261226T003000
+DTEND:20261226T090000
+SUMMARY:深夜勤 (Late Night Shift - 三交代)
+DESCRIPTION:Cycle Day 13/14 | Code: DEEP | Sankoutai: Deep-night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DEEP
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day14-20261227@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 14/14 | Code: OFF | Sankoutai: Rest day | More templa
+ tes: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day15-20261228@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261228T083000
+DTEND:20261228T170000
+SUMMARY:日勤 (Day Shift - 二交代)
+DESCRIPTION:Cycle Day 1/14 | Code: DAY | Nikoutai: Standard day shift (incl
+ udes 30m break) | More templates: https://jipaiban.junshian.cn/en/template
+ s/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day16-20261229@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261229T083000
+DTEND:20261229T170000
+SUMMARY:日勤 (Day Shift - 二交代)
+DESCRIPTION:Cycle Day 2/14 | Code: DAY | Nikoutai: Standard day shift | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day17-20261230@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261230T163000
+DTEND:20261231T090000
+SUMMARY:夜勤 (16h Night Shift - 二交代)
+DESCRIPTION:Cycle Day 3/14 | Code: NIGHT16 | Nikoutai: Overnight shift endi
+ ng 09:00 next day | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,NIGHT16
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day18-20261231@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:夜勤明け (Post-Night Off)
+DESCRIPTION:Cycle Day 4/14 | Code: AKE | Nikoutai: Morning release after 16
+ h night | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,AKE
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day19-20270101@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 5/14 | Code: OFF | Nikoutai: Scheduled rest day | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day20-20270102@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270102T083000
+DTEND:20270102T170000
+SUMMARY:日勤 (Day Shift - 二交代)
+DESCRIPTION:Cycle Day 6/14 | Code: DAY | Nikoutai: Standard day shift | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day21-20270103@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 7/14 | Code: OFF | Nikoutai: Scheduled rest day | Mor
+ e templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day22-20270104@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270104T083000
+DTEND:20270104T170000
+SUMMARY:日勤 (Day Shift - 三交代)
+DESCRIPTION:Cycle Day 8/14 | Code: DAY | Sankoutai: Day shift | More templa
+ tes: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DAY
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day23-20270105@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270105T163000
+DTEND:20270106T010000
+SUMMARY:準夜勤 (Evening Shift - 三交代)
+DESCRIPTION:Cycle Day 9/14 | Code: SEMI | Sankoutai: Semi-night shift (16:3
+ 0-01:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,SEMI
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day24-20270106@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270106T163000
+DTEND:20270107T010000
+SUMMARY:準夜勤 (Evening Shift - 三交代)
+DESCRIPTION:Cycle Day 10/14 | Code: SEMI | Sankoutai: Semi-night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,SEMI
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day25-20270107@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 11/14 | Code: OFF | Sankoutai: Rest day | More templa
+ tes: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day26-20270108@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270108T003000
+DTEND:20270108T090000
+SUMMARY:深夜勤 (Late Night Shift - 三交代)
+DESCRIPTION:Cycle Day 12/14 | Code: DEEP | Sankoutai: Deep-night shift (00:
+ 30-09:00) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DEEP
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day27-20270109@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270109T003000
+DTEND:20270109T090000
+SUMMARY:深夜勤 (Late Night Shift - 三交代)
+DESCRIPTION:Cycle Day 13/14 | Code: DEEP | Sankoutai: Deep-night shift | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,DEEP
+END:VEVENT
+BEGIN:VEVENT
+UID:06-japan-two-and-three-shift-day28-20270110@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:公休 (Day Off)
+DESCRIPTION:Cycle Day 14/14 | Code: OFF | Sankoutai: Rest day | More templa
+ tes: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+END:VCALENDAR

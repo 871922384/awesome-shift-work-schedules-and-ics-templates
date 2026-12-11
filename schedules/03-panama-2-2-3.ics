@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Awesome Shift Work Schedules//jipaiban.junshian.cn//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panama 2-2-3 12-Hour Shift
+X-WR-CALDESC:Panama 2-2-3 12-Hour Shift (14-day cycle\, ~42h/wk avg). Sampl
+ e starting 2026-12-14. Region: North America & Global (24/7 Operations\, N
+ ursing\, Law Enforcement).
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day01-20261214@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261214T070000
+DTEND:20261214T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 1/14 | Code: D12 | Week 1: Mon (2 On) | More template
+ s: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day02-20261215@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261215T070000
+DTEND:20261215T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 2/14 | Code: D12 | Week 1: Tue (2 On) | More template
+ s: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day03-20261216@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 3/14 | Code: OFF | Week 1: Wed (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day04-20261217@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 4/14 | Code: OFF | Week 1: Thu (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day05-20261218@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261218T070000
+DTEND:20261218T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 5/14 | Code: D12 | Week 1: Fri (3 On - Working Weeken
+ d) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day06-20261219@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261219T070000
+DTEND:20261219T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 6/14 | Code: D12 | Week 1: Sat (3 On - Working Weeken
+ d) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day07-20261220@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261220T070000
+DTEND:20261220T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 7/14 | Code: D12 | Week 1: Sun (3 On - Working Weeken
+ d) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day08-20261221@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 8/14 | Code: OFF | Week 2: Mon (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day09-20261222@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 9/14 | Code: OFF | Week 2: Tue (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day10-20261223@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261223T070000
+DTEND:20261223T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 10/14 | Code: D12 | Week 2: Wed (2 On) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day11-20261224@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261224T070000
+DTEND:20261224T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 11/14 | Code: D12 | Week 2: Thu (2 On) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day12-20261225@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 12/14 | Code: OFF | Week 2: Fri (3 Off - Long Weekend
+ ) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day13-20261226@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 13/14 | Code: OFF | Week 2: Sat (3 Off - Long Weekend
+ ) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day14-20261227@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 14/14 | Code: OFF | Week 2: Sun (3 Off - Long Weekend
+ ) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day15-20261228@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261228T070000
+DTEND:20261228T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 1/14 | Code: D12 | Week 1: Mon (2 On) | More template
+ s: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day16-20261229@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261229T070000
+DTEND:20261229T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 2/14 | Code: D12 | Week 1: Tue (2 On) | More template
+ s: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day17-20261230@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 3/14 | Code: OFF | Week 1: Wed (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day18-20261231@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 4/14 | Code: OFF | Week 1: Thu (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day19-20270101@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270101T070000
+DTEND:20270101T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 5/14 | Code: D12 | Week 1: Fri (3 On - Working Weeken
+ d) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day20-20270102@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270102T070000
+DTEND:20270102T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 6/14 | Code: D12 | Week 1: Sat (3 On - Working Weeken
+ d) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day21-20270103@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270103T070000
+DTEND:20270103T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 7/14 | Code: D12 | Week 1: Sun (3 On - Working Weeken
+ d) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day22-20270104@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 8/14 | Code: OFF | Week 2: Mon (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day23-20270105@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 9/14 | Code: OFF | Week 2: Tue (2 Off) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day24-20270106@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270106T070000
+DTEND:20270106T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 10/14 | Code: D12 | Week 2: Wed (2 On) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day25-20270107@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270107T070000
+DTEND:20270107T190000
+SUMMARY:Day Shift 12h
+DESCRIPTION:Cycle Day 11/14 | Code: D12 | Week 2: Thu (2 On) | More templat
+ es: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,D12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day26-20270108@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 12/14 | Code: OFF | Week 2: Fri (3 Off - Long Weekend
+ ) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day27-20270109@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 13/14 | Code: OFF | Week 2: Sat (3 Off - Long Weekend
+ ) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:03-panama-2-2-3-day28-20270110@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 14/14 | Code: OFF | Week 2: Sun (3 Off - Long Weekend
+ ) | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Awesome Shift Work Schedules//jipaiban.junshian.cn//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brazil 12x36 Schedule (Escala 12x36)
+X-WR-CALDESC:Brazil 12x36 Schedule (Escala 12x36) (2-day cycle\, ~42h/wk av
+ g). Sample starting 2026-12-14. Region: Brazil (Hospitals\, Nursing\, Secu
+ rity - 12h Work / 36h Rest).
+BEGIN:VEVENT
+UID:07-brazil-12x36-day01-20261214@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261214T070000
+DTEND:20261214T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day02-20261215@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day03-20261216@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261216T070000
+DTEND:20261216T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day04-20261217@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day05-20261218@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261218T070000
+DTEND:20261218T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day06-20261219@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day07-20261220@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261220T070000
+DTEND:20261220T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day08-20261221@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day09-20261222@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261222T070000
+DTEND:20261222T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day10-20261223@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day11-20261224@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261224T070000
+DTEND:20261224T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day12-20261225@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day13-20261226@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261226T070000
+DTEND:20261226T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day14-20261227@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day15-20261228@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261228T070000
+DTEND:20261228T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day16-20261229@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day17-20261230@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261230T070000
+DTEND:20261230T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day18-20261231@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day19-20270101@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270101T070000
+DTEND:20270101T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day20-20270102@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day21-20270103@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270103T070000
+DTEND:20270103T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day22-20270104@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day23-20270105@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270105T070000
+DTEND:20270105T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day24-20270106@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day25-20270107@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270107T070000
+DTEND:20270107T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day26-20270108@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day27-20270109@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270109T070000
+DTEND:20270109T190000
+SUMMARY:Plantão 12h (12h Duty)
+DESCRIPTION:Cycle Day 1/2 | Code: T12 | Escala 12x36: 12h shift followed by
+  36h uninterrupted rest | More templates: https://jipaiban.junshian.cn/en/
+ templates/
+CATEGORIES:SHIFT-WORK,T12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-brazil-12x36-day28-20270110@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Folga 36h (36h Rest)
+DESCRIPTION:Cycle Day 2/2 | Code: FOLGA | Escala 12x36: Rest day (completes
+  36h rest window) | More templates: https://jipaiban.junshian.cn/en/templa
+ tes/
+CATEGORIES:SHIFT-WORK,FOLGA
+END:VEVENT
+END:VCALENDAR

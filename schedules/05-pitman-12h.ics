@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Awesome Shift Work Schedules//jipaiban.junshian.cn//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pitman 12-Hour Fixed-Shift Schedule
+X-WR-CALDESC:Pitman 12-Hour Fixed-Shift Schedule (14-day cycle\, ~42h/wk av
+ g). Sample starting 2026-12-14. Region: US\, UK & Global (Fixed Night Crew
+  Example\; 2-2-3 Pattern).
+BEGIN:VEVENT
+UID:05-pitman-12h-day01-20261214@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261214T190000
+DTEND:20261215T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 1/14 | Code: N12 | Week 1: Mon (Fixed Night Crew) | M
+ ore templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day02-20261215@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261215T190000
+DTEND:20261216T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 2/14 | Code: N12 | Week 1: Tue (Fixed Night Crew) | M
+ ore templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day03-20261216@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 3/14 | Code: OFF | Week 1: Wed (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day04-20261217@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 4/14 | Code: OFF | Week 1: Thu (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day05-20261218@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261218T190000
+DTEND:20261219T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 5/14 | Code: N12 | Week 1: Fri (Working Weekend) | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day06-20261219@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261219T190000
+DTEND:20261220T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 6/14 | Code: N12 | Week 1: Sat (Working Weekend) | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day07-20261220@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261220T190000
+DTEND:20261221T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 7/14 | Code: N12 | Week 1: Sun (Working Weekend) | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day08-20261221@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 8/14 | Code: OFF | Week 2: Mon (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day09-20261222@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 9/14 | Code: OFF | Week 2: Tue (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day10-20261223@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261223T190000
+DTEND:20261224T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 10/14 | Code: N12 | Week 2: Wed (Fixed Night Crew) | 
+ More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day11-20261224@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261224T190000
+DTEND:20261225T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 11/14 | Code: N12 | Week 2: Thu (Fixed Night Crew) | 
+ More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day12-20261225@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 12/14 | Code: OFF | Week 2: Fri (3-Day Weekend Off) |
+  More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day13-20261226@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 13/14 | Code: OFF | Week 2: Sat (3-Day Weekend Off) |
+  More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day14-20261227@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 14/14 | Code: OFF | Week 2: Sun (3-Day Weekend Off) |
+  More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day15-20261228@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261228T190000
+DTEND:20261229T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 1/14 | Code: N12 | Week 1: Mon (Fixed Night Crew) | M
+ ore templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day16-20261229@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261229T190000
+DTEND:20261230T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 2/14 | Code: N12 | Week 1: Tue (Fixed Night Crew) | M
+ ore templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day17-20261230@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 3/14 | Code: OFF | Week 1: Wed (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day18-20261231@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 4/14 | Code: OFF | Week 1: Thu (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day19-20270101@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270101T190000
+DTEND:20270102T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 5/14 | Code: N12 | Week 1: Fri (Working Weekend) | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day20-20270102@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270102T190000
+DTEND:20270103T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 6/14 | Code: N12 | Week 1: Sat (Working Weekend) | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day21-20270103@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270103T190000
+DTEND:20270104T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 7/14 | Code: N12 | Week 1: Sun (Working Weekend) | Mo
+ re templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day22-20270104@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 8/14 | Code: OFF | Week 2: Mon (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day23-20270105@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 9/14 | Code: OFF | Week 2: Tue (Off) | More templates
+ : https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day24-20270106@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270106T190000
+DTEND:20270107T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 10/14 | Code: N12 | Week 2: Wed (Fixed Night Crew) | 
+ More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day25-20270107@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270107T190000
+DTEND:20270108T070000
+SUMMARY:Fixed Night Shift 12h
+DESCRIPTION:Cycle Day 11/14 | Code: N12 | Week 2: Thu (Fixed Night Crew) | 
+ More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,N12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day26-20270108@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 12/14 | Code: OFF | Week 2: Fri (3-Day Weekend Off) |
+  More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day27-20270109@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 13/14 | Code: OFF | Week 2: Sat (3-Day Weekend Off) |
+  More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+BEGIN:VEVENT
+UID:05-pitman-12h-day28-20270110@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Off Duty
+DESCRIPTION:Cycle Day 14/14 | Code: OFF | Week 2: Sun (3-Day Weekend Off) |
+  More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF
+END:VEVENT
+END:VCALENDAR

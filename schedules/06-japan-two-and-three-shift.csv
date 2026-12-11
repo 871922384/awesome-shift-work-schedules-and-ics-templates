@@ -1,0 +1,29 @@
+day_in_cycle,sample_date,weekday,shift_code,shift_name,start_time,end_time,spans_next_day,hours,notes
+1,2026-12-14,Mon,DAY,日勤 (Day Shift - 二交代),08:30,17:00,no,8,Nikoutai: Standard day shift (includes 30m break)
+2,2026-12-15,Tue,DAY,日勤 (Day Shift - 二交代),08:30,17:00,no,8,Nikoutai: Standard day shift
+3,2026-12-16,Wed,NIGHT16,夜勤 (16h Night Shift - 二交代),16:30,09:00,yes,16,Nikoutai: Overnight shift ending 09:00 next day
+4,2026-12-17,Thu,AKE,夜勤明け (Post-Night Off),,,no,0,Nikoutai: Morning release after 16h night
+5,2026-12-18,Fri,OFF,公休 (Day Off),,,no,0,Nikoutai: Scheduled rest day
+6,2026-12-19,Sat,DAY,日勤 (Day Shift - 二交代),08:30,17:00,no,8,Nikoutai: Standard day shift
+7,2026-12-20,Sun,OFF,公休 (Day Off),,,no,0,Nikoutai: Scheduled rest day
+8,2026-12-21,Mon,DAY,日勤 (Day Shift - 三交代),08:30,17:00,no,8,Sankoutai: Day shift
+9,2026-12-22,Tue,SEMI,準夜勤 (Evening Shift - 三交代),16:30,01:00,yes,8,Sankoutai: Semi-night shift (16:30-01:00)
+10,2026-12-23,Wed,SEMI,準夜勤 (Evening Shift - 三交代),16:30,01:00,yes,8,Sankoutai: Semi-night shift
+11,2026-12-24,Thu,OFF,公休 (Day Off),,,no,0,Sankoutai: Rest day
+12,2026-12-25,Fri,DEEP,深夜勤 (Late Night Shift - 三交代),00:30,09:00,no,8,Sankoutai: Deep-night shift (00:30-09:00)
+13,2026-12-26,Sat,DEEP,深夜勤 (Late Night Shift - 三交代),00:30,09:00,no,8,Sankoutai: Deep-night shift
+14,2026-12-27,Sun,OFF,公休 (Day Off),,,no,0,Sankoutai: Rest day
+1,2026-12-28,Mon,DAY,日勤 (Day Shift - 二交代),08:30,17:00,no,8,Nikoutai: Standard day shift (includes 30m break)
+2,2026-12-29,Tue,DAY,日勤 (Day Shift - 二交代),08:30,17:00,no,8,Nikoutai: Standard day shift
+3,2026-12-30,Wed,NIGHT16,夜勤 (16h Night Shift - 二交代),16:30,09:00,yes,16,Nikoutai: Overnight shift ending 09:00 next day
+4,2026-12-31,Thu,AKE,夜勤明け (Post-Night Off),,,no,0,Nikoutai: Morning release after 16h night
+5,2027-01-01,Fri,OFF,公休 (Day Off),,,no,0,Nikoutai: Scheduled rest day
+6,2027-01-02,Sat,DAY,日勤 (Day Shift - 二交代),08:30,17:00,no,8,Nikoutai: Standard day shift
+7,2027-01-03,Sun,OFF,公休 (Day Off),,,no,0,Nikoutai: Scheduled rest day
+8,2027-01-04,Mon,DAY,日勤 (Day Shift - 三交代),08:30,17:00,no,8,Sankoutai: Day shift
+9,2027-01-05,Tue,SEMI,準夜勤 (Evening Shift - 三交代),16:30,01:00,yes,8,Sankoutai: Semi-night shift (16:30-01:00)
+10,2027-01-06,Wed,SEMI,準夜勤 (Evening Shift - 三交代),16:30,01:00,yes,8,Sankoutai: Semi-night shift
+11,2027-01-07,Thu,OFF,公休 (Day Off),,,no,0,Sankoutai: Rest day
+12,2027-01-08,Fri,DEEP,深夜勤 (Late Night Shift - 三交代),00:30,09:00,no,8,Sankoutai: Deep-night shift (00:30-09:00)
+13,2027-01-09,Sat,DEEP,深夜勤 (Late Night Shift - 三交代),00:30,09:00,no,8,Sankoutai: Deep-night shift
+14,2027-01-10,Sun,OFF,公休 (Day Off),,,no,0,Sankoutai: Rest day

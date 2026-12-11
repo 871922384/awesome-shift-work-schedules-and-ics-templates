@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Awesome Shift Work Schedules//jipaiban.junshian.cn//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Firefighter 24/48 Shift Schedule
+X-WR-CALDESC:Firefighter 24/48 Shift Schedule (3-day cycle\, ~56h/wk avg). 
+ Sample starting 2026-12-14. Region: US & International Fire/EMS (3-Platoon
+  A/B/C: 24h On\, 48h Off).
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day01-20261214@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261214T080000
+DTEND:20261215T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day02-20261215@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day03-20261216@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day04-20261217@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261217T080000
+DTEND:20261218T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day05-20261218@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day06-20261219@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day07-20261220@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261220T080000
+DTEND:20261221T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day08-20261221@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day09-20261222@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day10-20261223@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261223T080000
+DTEND:20261224T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day11-20261224@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day12-20261225@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day13-20261226@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261226T080000
+DTEND:20261227T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day14-20261227@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day15-20261228@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day16-20261229@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20261229T080000
+DTEND:20261230T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day17-20261230@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day18-20261231@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day19-20270101@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270101T080000
+DTEND:20270102T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day20-20270102@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day21-20270103@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day22-20270104@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270104T080000
+DTEND:20270105T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day23-20270105@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day24-20270106@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day25-20270107@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270107T080000
+DTEND:20270108T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day26-20270108@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day27-20270109@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day28-20270110@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART:20270110T080000
+DTEND:20270111T080000
+SUMMARY:24-Hour On Duty (Platoon A)
+DESCRIPTION:Cycle Day 1/3 | Code: ON24 | 24h continuous shift starting 08:0
+ 0\, ending 08:00 next morning | More templates: https://jipaiban.junshian.
+ cn/en/templates/
+CATEGORIES:SHIFT-WORK,ON24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day29-20270111@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Off Duty (Day 1 of 2)
+DESCRIPTION:Cycle Day 2/3 | Code: OFF1 | First 24h off after relief at 08:0
+ 0 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF1
+END:VEVENT
+BEGIN:VEVENT
+UID:08-firefighter-24-48-day30-20270112@jipaiban.junshian.cn
+DTSTAMP:20261211T084000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Off Duty (Day 2 of 2)
+DESCRIPTION:Cycle Day 3/3 | Code: OFF2 | Second 24h off before returning at
+  08:00 | More templates: https://jipaiban.junshian.cn/en/templates/
+CATEGORIES:SHIFT-WORK,OFF2
+END:VEVENT
+END:VCALENDAR

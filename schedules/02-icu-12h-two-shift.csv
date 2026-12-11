@@ -1,0 +1,29 @@
+day_in_cycle,sample_date,weekday,shift_code,shift_name,start_time,end_time,spans_next_day,hours,notes
+1,2026-12-14,Mon,D12,Day Shift 12h (白班),08:00,20:00,no,12,12h ICU Day Shift
+2,2026-12-15,Tue,N12,Night Shift 12h (夜班),20:00,08:00,yes,12,12h ICU Night Shift (ends next morning 08:00)
+3,2026-12-16,Wed,OFF,Post-Night Rest (下夜休),,,no,0,Recovery day after night shift
+4,2026-12-17,Thu,OFF,Rest Day (休),,,no,0,Full day off before next Day shift
+1,2026-12-18,Fri,D12,Day Shift 12h (白班),08:00,20:00,no,12,12h ICU Day Shift
+2,2026-12-19,Sat,N12,Night Shift 12h (夜班),20:00,08:00,yes,12,12h ICU Night Shift (ends next morning 08:00)
+3,2026-12-20,Sun,OFF,Post-Night Rest (下夜休),,,no,0,Recovery day after night shift
+4,2026-12-21,Mon,OFF,Rest Day (休),,,no,0,Full day off before next Day shift
+1,2026-12-22,Tue,D12,Day Shift 12h (白班),08:00,20:00,no,12,12h ICU Day Shift
+2,2026-12-23,Wed,N12,Night Shift 12h (夜班),20:00,08:00,yes,12,12h ICU Night Shift (ends next morning 08:00)
+3,2026-12-24,Thu,OFF,Post-Night Rest (下夜休),,,no,0,Recovery day after night shift
+4,2026-12-25,Fri,OFF,Rest Day (休),,,no,0,Full day off before next Day shift
+1,2026-12-26,Sat,D12,Day Shift 12h (白班),08:00,20:00,no,12,12h ICU Day Shift
+2,2026-12-27,Sun,N12,Night Shift 12h (夜班),20:00,08:00,yes,12,12h ICU Night Shift (ends next morning 08:00)
+3,2026-12-28,Mon,OFF,Post-Night Rest (下夜休),,,no,0,Recovery day after night shift
+4,2026-12-29,Tue,OFF,Rest Day (休),,,no,0,Full day off before next Day shift
+1,2026-12-30,Wed,D12,Day Shift 12h (白班),08:00,20:00,no,12,12h ICU Day Shift
+2,2026-12-31,Thu,N12,Night Shift 12h (夜班),20:00,08:00,yes,12,12h ICU Night Shift (ends next morning 08:00)
+3,2027-01-01,Fri,OFF,Post-Night Rest (下夜休),,,no,0,Recovery day after night shift
+4,2027-01-02,Sat,OFF,Rest Day (休),,,no,0,Full day off before next Day shift
+1,2027-01-03,Sun,D12,Day Shift 12h (白班),08:00,20:00,no,12,12h ICU Day Shift
+2,2027-01-04,Mon,N12,Night Shift 12h (夜班),20:00,08:00,yes,12,12h ICU Night Shift (ends next morning 08:00)
+3,2027-01-05,Tue,OFF,Post-Night Rest (下夜休),,,no,0,Recovery day after night shift
+4,2027-01-06,Wed,OFF,Rest Day (休),,,no,0,Full day off before next Day shift
+1,2027-01-07,Thu,D12,Day Shift 12h (白班),08:00,20:00,no,12,12h ICU Day Shift
+2,2027-01-08,Fri,N12,Night Shift 12h (夜班),20:00,08:00,yes,12,12h ICU Night Shift (ends next morning 08:00)
+3,2027-01-09,Sat,OFF,Post-Night Rest (下夜休),,,no,0,Recovery day after night shift
+4,2027-01-10,Sun,OFF,Rest Day (休),,,no,0,Full day off before next Day shift

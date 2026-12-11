@@ -1,0 +1,33 @@
+day_in_cycle,sample_date,weekday,shift_code,shift_name,start_time,end_time,spans_next_day,hours,notes
+1,2026-12-14,Mon,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 1/2
+2,2026-12-15,Tue,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 2/2
+3,2026-12-16,Wed,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 1/2
+4,2026-12-17,Thu,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 2/2
+5,2026-12-18,Fri,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 1/2
+6,2026-12-19,Sat,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 2/2
+7,2026-12-20,Sun,OFF,Rest Day (休息),,,no,0,Off 1/2
+8,2026-12-21,Mon,OFF,Rest Day (休息),,,no,0,Off 2/2
+1,2026-12-22,Tue,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 1/2
+2,2026-12-23,Wed,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 2/2
+3,2026-12-24,Thu,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 1/2
+4,2026-12-25,Fri,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 2/2
+5,2026-12-26,Sat,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 1/2
+6,2026-12-27,Sun,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 2/2
+7,2026-12-28,Mon,OFF,Rest Day (休息),,,no,0,Off 1/2
+8,2026-12-29,Tue,OFF,Rest Day (休息),,,no,0,Off 2/2
+1,2026-12-30,Wed,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 1/2
+2,2026-12-31,Thu,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 2/2
+3,2027-01-01,Fri,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 1/2
+4,2027-01-02,Sat,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 2/2
+5,2027-01-03,Sun,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 1/2
+6,2027-01-04,Mon,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 2/2
+7,2027-01-05,Tue,OFF,Rest Day (休息),,,no,0,Off 1/2
+8,2027-01-06,Wed,OFF,Rest Day (休息),,,no,0,Off 2/2
+1,2027-01-07,Thu,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 1/2
+2,2027-01-08,Fri,D,Day Shift (白班),08:00,16:00,no,8,Crew A Day 2/2
+3,2027-01-09,Sat,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 1/2
+4,2027-01-10,Sun,E,Evening Shift (中班/小夜),16:00,00:00,yes,8,Crew A Evening 2/2
+5,2027-01-11,Mon,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 1/2
+6,2027-01-12,Tue,N,Night Shift (夜班/大夜),00:00,08:00,no,8,Crew A Night 2/2
+7,2027-01-13,Wed,OFF,Rest Day (休息),,,no,0,Off 1/2
+8,2027-01-14,Thu,OFF,Rest Day (休息),,,no,0,Off 2/2
