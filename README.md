@@ -23,7 +23,11 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
-**New in this release / 本次更新**: [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [24 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-24-个开源仓库) · [MCP v1.7.0: 25 tools + 8 datasets](#ai-agent--mcp-integration)
+**New in this release / 本次更新**: [dynamic `.ics` shift hub](https://jipaiban.junshian.cn/en/shift-hub/) · [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [24 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-24-个开源仓库) · [MCP v1.7.0: 25 tools + 8 datasets](#ai-agent--mcp-integration)
+
+**Live scale (2026-12-12) / 线上规模**: **116,300 pages** = 107,102 SSR shift URLs + 9,198 static pages. Part of a **3,357,424-URL**, 8-language network (1,736,867 unique canonical URLs). Dynamic entry: [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/); machine-readable [OpenAPI](https://global.jikeyan.cn/api/v1/openapi.json).
+
+线上规模 **116,300 页** = 107,102 条 Go SSR 排班 URL + 9,198 条静态页，属于 **3,357,424 条** 8 语种页面网络（唯一规范 URL 1,736,867）；动态入口为 `/en/shift-hub/`。
 
 ---
 
@@ -86,9 +90,9 @@ Wave-18 在全年矩阵之上增加逐月可打印层：**12 月 × 21 班制 ×
 | --- | --- | --- |
 | Monthly calendars | [/calendars-2027/month/2027-01/](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) | January 2027, all patterns and languages; change the month segment for the other 11 months |
 
-**Site total**: the shift site now publishes **9,198 pages** = 2,016 annual matrix + 2,016 monthly pattern pages + 1,680 pairwise comparison pages + 1,128 single-holiday duty-matrix pages + 1,536 career × pattern pages + 96 country indexes + 192 career guides + 8 career indexes + 56 career categories + 366 retained legacy tool pages + 96 month-comparison indexes + 8 comparison index pages.
+**Site total**: the shift site now publishes **116,300 pages** = 107,102 Go SSR shift URLs + 2,016 annual matrix + 2,016 monthly pattern pages + 1,680 pairwise comparison pages + 1,128 single-holiday duty-matrix pages + 1,536 career × pattern pages + 96 country indexes + 192 career guides + 8 career indexes + 56 career categories + 366 retained legacy tool pages + 96 month-comparison indexes + 8 comparison index pages. Dynamic `.ics` entry: [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/).
 
-**站点合计**：倒班站现为 **9,198 页** = 2,016 年度矩阵 + 2,016 逐月班制页 + 1,680 班制两两对比页 + 1,128 单节假日值班矩阵页 + 1,536 职业 × 班制适配页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页。
+**站点合计**：倒班站现为 **116,300 页** = 107,102 条 Go SSR 排班 URL + 2,016 年度矩阵 + 2,016 逐月班制页 + 1,680 班制两两对比页 + 1,128 单节假日值班矩阵页 + 1,536 职业 × 班制适配页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页；动态 `.ics` 入口为 `/en/shift-hub/`。
 
 ## Pairwise Shift-Pattern Comparisons (1,680 Pages)
 
@@ -202,9 +206,9 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### Open-source repositories in this ecosystem / 本生态的 24 个开源仓库
 
-All repositories are public, free to use without an account, and state their own scope. The four live sites publish **133,888 indexable URLs across 8 languages**; the shift site alone is **9,198 pages**.
+All repositories are public, free to use without an account, and state their own scope. The four live sites publish **3,357,424 indexable URLs across 8 languages** (1,736,867 unique canonical URLs); the shift site alone is **116,300 pages**.
 
-以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **133,888 条 8 语种可索引 URL**；倒班站单独 **9,198 页**。
+以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **3,357,424 条 8 语种可索引 URL**（唯一规范 URL 1,736,867）；倒班站单独 **116,300 页**。
 
 | Repository | Version | What it provides |
 | --- | --- | --- |
@@ -230,7 +234,7 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | Zero-dependency `cif-calc` for Aalen-Johansen CIF, Gray (1988) test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards; R `survival` / `cmprsk` parity; 25/25 tests |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Zero-dependency Rücker (2012) graph-theoretical network meta-analysis with league table, P-scores and node-splitting; R `netmeta 3.9.0` parity; 50/50 tests |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | Free clinical research tools, 7,500 OA journals, a 968-page 8-language glossary, 400 biostatistics guides and checklists |
-| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 9,198-page 2027 calendar site, country indexes and career guides |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 116,300-page 2027 calendar site, country indexes and career guides |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable `.csv` templates for both research projects and shift rotations |
 
 ---
