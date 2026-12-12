@@ -23,7 +23,7 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
-**New in this release / 本次更新**: [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [22 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-22-个开源仓库) · [MCP v1.6.0: 23 tools + 8 datasets](#ai-agent--mcp-integration)
+**New in this release / 本次更新**: [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [24 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-24-个开源仓库) · [MCP v1.7.0: 25 tools + 8 datasets](#ai-agent--mcp-integration)
 
 ---
 
@@ -182,7 +182,7 @@ The shift library is readable by AI assistants as structured data, so a planning
 | **Agent manifest** | [/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) | Capabilities, entry points and the scope statement an agent should respect |
 | **Shift template catalog** | [/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) | Machine-readable list of all 21 templates: id, cycle days, shift codes, hours, `.csv` / `.ics` URLs |
 
-**MCP tool**: [`generate_shift_cycle`](https://github.com/871922384/jikeyan-research-mcp) in the MIT-licensed **`jikeyan-research-mcp` v1.6.0** server turns a pattern, a start date and a team index into a valid RFC 5545 calendar — the same generator that produced the 2027 pages above. v1.6.0 exposes **23 tools and 8 CC-BY-4.0 datasets** with 133/133 tests, including `get_2027_holiday_shift_calendar` for the 12-country holiday overlay, `lookup_clinical_glossary` for 120 bilingual clinical-research terms, and the clinical engines for Table 2 regression, RCT randomization, agreement/reliability, GRADE, Rubin's Rules and multiple testing.
+**MCP tool**: [`generate_shift_cycle`](https://github.com/871922384/jikeyan-research-mcp) in the MIT-licensed **`jikeyan-research-mcp` v1.7.0** server turns a pattern, a start date and a team index into a valid RFC 5545 calendar — the same generator that produced the 2027 pages above. v1.7.0 exposes **25 tools and 8 CC-BY-4.0 datasets** with 151/151 tests, including `get_2027_holiday_shift_calendar` for the 12-country holiday overlay, `lookup_clinical_glossary` for 120 bilingual clinical-research terms, and the clinical engines for Table 2 regression, RCT randomization, agreement/reliability, GRADE, Rubin's Rules, multiple testing, competing-risks CIF and network meta-analysis.
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -200,7 +200,7 @@ npx -y github:871922384/jikeyan-research-mcp
 - **Deterministic output**: the tool returns the cycle map plus the `.ics` body, so a caller can diff two calendars instead of trusting prose.
 - **Scope is encoded, not implied**: the agent manifest states that the data is for scheduling only and must not be presented as payroll or staffing automation.
 
-### Open-source repositories in this ecosystem / 本生态的 22 个开源仓库
+### Open-source repositories in this ecosystem / 本生态的 24 个开源仓库
 
 All repositories are public, free to use without an account, and state their own scope. The four live sites publish **133,888 indexable URLs across 8 languages**; the shift site alone is **9,198 pages**.
 
@@ -208,8 +208,8 @@ All repositories are public, free to use without an account, and state their own
 
 | Repository | Version | What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.6.0` | 23 no-auth MCP tools and 8 CC-BY-4.0 datasets, including `generate_shift_cycle` and `get_2027_holiday_shift_calendar`; 133/133 tests |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.4.0` | 15 cross-platform agent skills; 34/34 tests, 66 HTTP-200 endpoints; `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.7.0` | 25 no-auth MCP tools and 8 CC-BY-4.0 datasets, including `generate_shift_cycle` and `get_2027_holiday_shift_calendar`; 151/151 tests |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.5.0` | 17 cross-platform agent skills; 34/34 tests, 66 HTTP-200 endpoints; `npx skills add 871922384/jikeyan-agent-skills` |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade figure types: zero-dependency Python SVG CLI plus 12 R and 12 Python templates |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference |
@@ -227,6 +227,8 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-evidence-grading-grade-cli`](https://github.com/871922384/clinical-evidence-grading-grade-cli) | `v1.0.0` | Zero-dependency `grade-sof` for GRADE certainty and Summary of Findings with absolute risk, Altman NNT, OIS and six exports |
 | [`missing-data-rubins-rules-cli`](https://github.com/871922384/missing-data-rubins-rules-cli) | `v1.0.0` | Missing-data audit, Rubin's Rules with Barnard–Rubin df/FMI and tipping-point sensitivity heatmaps |
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | Seven FWER/FDR methods, Storey q-values and Lan-DeMets group-sequential boundaries |
+| [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | Zero-dependency `cif-calc` for Aalen-Johansen CIF, Gray (1988) test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards; R `survival` / `cmprsk` parity; 25/25 tests |
+| [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Zero-dependency Rücker (2012) graph-theoretical network meta-analysis with league table, P-scores and node-splitting; R `netmeta 3.9.0` parity; 50/50 tests |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | Free clinical research tools, 7,500 OA journals, a 968-page 8-language glossary, 400 biostatistics guides and checklists |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 9,198-page 2027 calendar site, country indexes and career guides |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable `.csv` templates for both research projects and shift rotations |
