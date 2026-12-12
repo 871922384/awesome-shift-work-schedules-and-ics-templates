@@ -23,7 +23,7 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
-**New in this release / 本次更新**: [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [14 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-14-个开源仓库) · [MCP v1.3.0: 15 tools + 8 datasets](#ai-agent--mcp-integration)
+**New in this release / 本次更新**: [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [16 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-16-个开源仓库) · [MCP v1.4.0: 17 tools + 8 datasets](#ai-agent--mcp-integration)
 
 ---
 
@@ -86,9 +86,22 @@ Wave-18 在全年矩阵之上增加逐月可打印层：**12 月 × 21 班制 ×
 | --- | --- | --- |
 | Monthly calendars | [/calendars-2027/month/2027-01/](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) | January 2027, all patterns and languages; change the month segment for the other 11 months |
 
-**Site total**: the shift site now publishes **4,846 pages** = 2,016 annual matrix + 2,016 monthly pattern pages + 96 country indexes + 192 career guides + 8 career indexes + 56 career categories + 366 retained legacy tool pages + 96 month-comparison indexes.
+**Site total**: the shift site now publishes **6,534 pages** = 2,016 annual matrix + 2,016 monthly pattern pages + 1,680 pairwise comparison pages + 96 country indexes + 192 career guides + 8 career indexes + 56 career categories + 366 retained legacy tool pages + 96 month-comparison indexes + 8 comparison index pages.
 
-**站点合计**：倒班站现为 **4,846 页** = 2,016 年度矩阵 + 2,016 逐月班制页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引。
+**站点合计**：倒班站现为 **6,534 页** = 2,016 年度矩阵 + 2,016 逐月班制页 + 1,680 班制两两对比页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页。
+
+## Pairwise Shift-Pattern Comparisons (1,680 Pages)
+
+Wave-19 adds the full pairwise comparison matrix across the 21 shift patterns: **C(21, 2) = 210 pairs × 8 languages = 1,680 comparison pages**, plus 8 language index pages. Each page puts two patterns side by side — cycle length, average weekly hours, night-shift load, weekend rest, holiday overlap — so a team choosing between, for example, Panama 2-2-3 and DuPont 12h can compare them on the dimensions that actually differ.
+
+Wave-19 增加 21 种班制的全量两两对比矩阵：**C(21,2) = 210 对 × 8 语种 = 1,680 个对比页**，另有 8 个语种索引页。每页并列两种班制的周期长度、周均工时、夜班负荷、周末休息与节假日重叠，方便在 Panama 2-2-3 与 DuPont 12h 这类候选之间按真实差异做选择。
+
+| Entry Point | Example | Coverage |
+| --- | --- | --- |
+| Comparison hub | [/compare/](https://jipaiban.junshian.cn/compare/) | All 210 pairs, 8 languages |
+| Single comparison | [/compare/dupont-12h-vs-panama-2-2-3/](https://jipaiban.junshian.cn/compare/dupont-12h-vs-panama-2-2-3/) | Two patterns side by side, printable |
+
+> Scope: comparisons describe schedule structure only. They do not rank patterns as better or worse, and they do not compute pay, overtime or allowances.
 
 ## Country Index Pages (96)
 
@@ -137,7 +150,7 @@ The shift library is readable by AI assistants as structured data, so a planning
 | **Agent manifest** | [/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) | Capabilities, entry points and the scope statement an agent should respect |
 | **Shift template catalog** | [/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) | Machine-readable list of all 21 templates: id, cycle days, shift codes, hours, `.csv` / `.ics` URLs |
 
-**MCP tool**: [`generate_shift_cycle`](https://github.com/871922384/jikeyan-research-mcp) in the MIT-licensed **`jikeyan-research-mcp` v1.3.0** server turns a pattern, a start date and a team index into a valid RFC 5545 calendar — the same generator that produced the 2027 pages above. v1.3.0 exposes **15 tools and 8 CC-BY-4.0 datasets** with 85/85 tests, including `get_2027_holiday_shift_calendar` for the 12-country holiday overlay and `lookup_clinical_glossary` for 120 bilingual clinical-research terms.
+**MCP tool**: [`generate_shift_cycle`](https://github.com/871922384/jikeyan-research-mcp) in the MIT-licensed **`jikeyan-research-mcp` v1.4.0** server turns a pattern, a start date and a team index into a valid RFC 5545 calendar — the same generator that produced the 2027 pages above. v1.4.0 exposes **17 tools and 8 CC-BY-4.0 datasets** with 99/99 tests, including `get_2027_holiday_shift_calendar` for the 12-country holiday overlay and `lookup_clinical_glossary` for 120 bilingual clinical-research terms.
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -155,16 +168,16 @@ npx -y github:871922384/jikeyan-research-mcp
 - **Deterministic output**: the tool returns the cycle map plus the `.ics` body, so a caller can diff two calendars instead of trusting prose.
 - **Scope is encoded, not implied**: the agent manifest states that the data is for scheduling only and must not be presented as payroll or staffing automation.
 
-### Open-source repositories in this ecosystem / 本生态的 14 个开源仓库
+### Open-source repositories in this ecosystem / 本生态的 16 个开源仓库
 
-All repositories are public, free to use without an account, and state their own scope. The four live sites publish **129,536 indexable URLs across 8 languages**; the shift site alone is **4,846 pages**.
+All repositories are public, free to use without an account, and state their own scope. The four live sites publish **131,224 indexable URLs across 8 languages**; the shift site alone is **6,534 pages**.
 
-以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **129,536 条 8 语种可索引 URL**；倒班站单独 **4,846 页**。
+以下仓库全部公开、免账号，并各自写明适用范围。四个线上站点合计 **131,224 条 8 语种可索引 URL**；倒班站单独 **6,534 页**。
 
 | Repository | Version | What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.3.0` | 15 no-auth MCP tools and 8 CC-BY-4.0 datasets, including `generate_shift_cycle` and `get_2027_holiday_shift_calendar`; 85/85 tests |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.1.0` | 8 cross-platform agent skills; `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.4.0` | 17 no-auth MCP tools and 8 CC-BY-4.0 datasets, including `generate_shift_cycle` and `get_2027_holiday_shift_calendar`; 99/99 tests |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.2.0` | 10 cross-platform agent skills; 34/34 tests; `npx skills add 871922384/jikeyan-agent-skills` |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade figure types: zero-dependency Python SVG CLI plus 12 R and 12 Python templates |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference |
@@ -174,8 +187,10 @@ All repositories are public, free to use without an account, and state their own
 | [`meta-analysis-calculator-cli`](https://github.com/871922384/meta-analysis-calculator-cli) | `v1.0.0` | Zero-dependency `meta-calc` for pooled effect sizes, heterogeneity, Egger and forest/funnel SVG |
 | [`diagnostic-test-accuracy-cli`](https://github.com/871922384/diagnostic-test-accuracy-cli) | `v1.0.0` | Zero-dependency `dta-calc` for 2×2 accuracy, DeLong ROC, decision curves and calibration |
 | [`survival-analysis-km-logrank-cli`](https://github.com/871922384/survival-analysis-km-logrank-cli) | `v1.0.0` | Zero-dependency `surv-calc` for Kaplan-Meier, log-rank, Cox, C-index and RMST |
+| [`propensity-score-matching-cli`](https://github.com/871922384/propensity-score-matching-cli) | `v1.0.0` | Zero-dependency `psm-calc` for propensity-score matching, IPTW, balance diagnostics and Love plots |
+| [`clinical-table1-baseline-cli`](https://github.com/871922384/clinical-table1-baseline-cli) | `v1.0.0` | Zero-dependency `table1-calc` for clinical Table 1 baselines with SMD and six publication-grade exports |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | Free clinical research tools, 7,500 OA journals, a 968-page 8-language glossary, 400 biostatistics guides and checklists |
-| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 4,846-page 2027 calendar matrix, country indexes and career guides |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 6,534-page 2027 calendar site, country indexes and career guides |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable `.csv` templates for both research projects and shift rotations |
 
 ---
