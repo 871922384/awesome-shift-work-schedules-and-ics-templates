@@ -23,7 +23,7 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
-**New in this release / 本次更新**: [dynamic `.ics` shift hub](https://jipaiban.junshian.cn/en/shift-hub/) · [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [fair leave & duty draw tools](https://jipaiban.junshian.cn/tools/lucky-draw/) · [55 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-55-个开源仓库) · [MCP v2.3.0: 44 tools + 8 datasets](#ai-agent--mcp-integration)
+**New in this release / 本次更新**: [dynamic `.ics` shift hub](https://jipaiban.junshian.cn/en/shift-hub/) · [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [fair leave & duty draw tools](https://jipaiban.junshian.cn/tools/lucky-draw/) · [56 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-56-个开源仓库) · [MCP v2.3.0: 44 tools + 8 datasets](#ai-agent--mcp-integration)
 
 **Live scale (2026-12-13) / 线上规模**: **618,956 pages** = 609,758 SSR shift URLs + 9,198 static pages, across 40 countries, 21 shift cycles and 2026–2029. Part of a **24,697,728-URL**, 8-language network across 4 domains (12,658,347 unique canonical URLs). Dynamic entry: [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/); machine-readable [OpenAPI](https://global.jikeyan.cn/api/v1/openapi.json).
 
@@ -204,7 +204,7 @@ npx -y github:871922384/jikeyan-research-mcp
 - **Deterministic output**: the tool returns the cycle map plus the `.ics` body, so a caller can diff two calendars instead of trusting prose.
 - **Scope is encoded, not implied**: the agent manifest states that the data is for scheduling only and must not be presented as payroll or staffing automation.
 
-### Open-source repositories in this ecosystem / 本生态的 55 个开源仓库
+### Open-source repositories in this ecosystem / 本生态的 56 个开源仓库
 
 All repositories are public, free to use without an account, and state their own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs); the shift site alone is **618,956 pages** across 40 countries, 21 shift cycles and 2026–2029.
 
@@ -255,6 +255,7 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-quasi-experimental-its-did-cli`](https://github.com/871922384/clinical-quasi-experimental-its-did-cli) | `v1.0.0` | `clinical-its-did`: segmented ITS, Newey-West HAC, AR(1) GLS, controlled ITS and TWFE DiD; 312/312 tests |
 | [`clinical-nonparametric-exact-tests-cli`](https://github.com/871922384/clinical-nonparametric-exact-tests-cli) | `v1.0.0` | `clinical-nonparam`: Mann-Whitney, signed-rank, Kruskal-Wallis, Friedman, exact tests and Hodges-Lehmann intervals; 361/361 tests |
 | [`clinical-bayesian-trial-design-cli`](https://github.com/871922384/clinical-bayesian-trial-design-cli) | `v1.0.0` | `clinical-bayes-trial`: Beta-Binomial posterior, PPoS, Simon two-stage, BOIN and O'Hagan assurance; 297/297 tests |
+| [`clinical-bayesian-meta-cli`](https://github.com/871922384/clinical-bayesian-meta-cli) | `v1.0.0` | `clinical-bayes-meta`: Bayesian hierarchical random-effects meta-analysis with exact 2D Gauss–Legendre quadrature, Turner / Half-Normal / Half-Cauchy priors, exact posterior intervals, a Savage–Dickey `BF10` for heterogeneity and study-level shrinkage; independent R 4.6.1 parity on 329 checks to about 1e-12; 822 pytest checks |
 | [`clinical-subgroup-interaction-forest-cli`](https://github.com/871922384/clinical-subgroup-interaction-forest-cli) | `v1.0.0` | `clinical-subgroup`: 2×2 subgroup effects, Cochran Q / Breslow-Day / Gail-Simon interaction tests, multiplicity-adjusted p-values, arm × subgroup regression and forest-plot SVG; 619/619 tests |
 | [`clinical-causal-mediation-analysis-cli`](https://github.com/871922384/clinical-causal-mediation-analysis-cli) | `v1.0.0` | `clinical-mediation`: Imai–Keele–Tingley ACME/ADE decomposition, Sobel / Aroian / Goodman tests, Monte-Carlo inference, IKY sensitivity analysis and SVG output; 352/352 tests |
 | [`jikeyan-scholar-workbench`](https://github.com/871922384/jikeyan-scholar-workbench) | `v1.0.0` | Local-first, zero-auth research workbench with multi-registry search, lawful open-access reading, citation graph, reference verification and a local SQLite store; 295/295 tests |
@@ -266,7 +267,7 @@ All repositories are public, free to use without an account, and state their own
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | Free clinical research tools, 7,500 OA journals, a 968-page 8-language glossary, 400 biostatistics guides and checklists |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 618,956-page calendar site, country indexes and career guides |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable `.csv` templates for both research projects and shift rotations |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile hub: all 55 public repositories, one-line install commands, the four live sites and the compliance boundary |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile hub: all 56 public repositories, one-line install commands, the four live sites and the compliance boundary |
 
 ---
 
@@ -295,6 +296,10 @@ Browser-based tools and reference guides hosted on **极排班 / Tembri** (no ma
 | **Night-Shift Quota Tracker** | EN | Tracks annual night-shift and weekend counts against a team quota; keep-count only, no wage or allowance calculation | [jipaiban.junshian.cn/en/tools/night-shift-quota/](https://jipaiban.junshian.cn/en/tools/night-shift-quota/) |
 | **Handover Board** | EN | Multi-timezone crew and on-call handover board for passing context across shifts; no payroll and no departmental auto-rostering | [jipaiban.junshian.cn/en/tools/handover-board/](https://jipaiban.junshian.cn/en/tools/handover-board/) |
 | **Shift Pattern Library** | EN | Global shift-pattern library with `.ics` deep links for each pattern; reference and export only, no wage or roster automation | [jipaiban.junshian.cn/en/tools/shift-pattern-library/](https://jipaiban.junshian.cn/en/tools/shift-pattern-library/) |
+| **Shift Break Planner** | EN | Staggered-break and meal-coverage planner for 8 / 10 / 12-hour shifts; shows minimum on-duty cover per window, no wage or roster automation | [jipaiban.junshian.cn/en/tools/shift-break-planner/](https://jipaiban.junshian.cn/en/tools/shift-break-planner/) |
+| **Circadian Shift Planner** | EN | Circadian light-anchor routine planner for 2026–2027 built around your own rotation; sleep and light cues only, not medical advice | [jipaiban.junshian.cn/en/tools/circadian-shift-planner/](https://jipaiban.junshian.cn/en/tools/circadian-shift-planner/) |
+| **PTO Bridge Optimizer** | EN | Turns the fewest leave days into the longest continuous break by bridging leave across weekends and holidays; planning only, no payroll | [jipaiban.junshian.cn/en/tools/pto-bridge-optimizer/](https://jipaiban.junshian.cn/en/tools/pto-bridge-optimizer/) |
+| **Team Fair Draw** | EN | Auditable team draw for holiday duty, PTO order and prize tiers with weighted fair tickets; records a draw, does not roster a department or compute wages | [jipaiban.junshian.cn/en/tools/team-fair-draw/](https://jipaiban.junshian.cn/en/tools/team-fair-draw/) |
 
 ---
 
