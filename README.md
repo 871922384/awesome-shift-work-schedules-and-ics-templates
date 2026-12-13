@@ -23,7 +23,7 @@
 | **Français (FR)** | [Guide en Français](https://jipaiban.junshian.cn/fr/) | Planning 3x8, gardes hospitalières en 12h et export calendrier `.ics` |
 | **Português (PT)** | [Guia em Português](https://jipaiban.junshian.cn/pt/) | Escala 12x36, plantões de enfermagem e exportação de calendário `.ics` |
 
-**New in this release / 本次更新**: [dynamic `.ics` shift hub](https://jipaiban.junshian.cn/en/shift-hub/) · [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [fair leave & duty draw tools](https://jipaiban.junshian.cn/tools/lucky-draw/) · [52 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-52-个开源仓库) · [MCP v2.3.0: 44 tools + 8 datasets](#ai-agent--mcp-integration)
+**New in this release / 本次更新**: [dynamic `.ics` shift hub](https://jipaiban.junshian.cn/en/shift-hub/) · [24 careers × 8 patterns × 8 languages career-pattern pages (1,536 pages)](#career--pattern-fit-pages-1536) · [2027 single-holiday duty matrix (1,128 pages)](#2027-single-holiday-duty-matrix-1128-pages) · [2027 12-country × 21-pattern × 8-language `.ics` matrix (2,016 pages)](#2027-12-country--21-pattern--8-language-holiday-overlap-ics-matrix-2016-pages) · [2027 monthly printable calendars](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) · [210 pairwise shift-pattern comparisons × 8 languages](#pairwise-shift-pattern-comparisons-1680-pages) · [96 country index pages](#country-index-pages-96) · [24 global shift-work careers × 8 languages (192 guides)](#global-shift-work-careers-library-256-pages) · [fair leave & duty draw tools](https://jipaiban.junshian.cn/tools/lucky-draw/) · [54 open-source ecosystem repositories](#open-source-repositories-in-this-ecosystem--本生态的-54-个开源仓库) · [MCP v2.3.0: 44 tools + 8 datasets](#ai-agent--mcp-integration)
 
 **Live scale (2026-12-13) / 线上规模**: **618,956 pages** = 609,758 SSR shift URLs + 9,198 static pages, across 40 countries, 21 shift cycles and 2026–2029. Part of a **24,697,728-URL**, 8-language network across 4 domains (12,658,347 unique canonical URLs). Dynamic entry: [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/); machine-readable [OpenAPI](https://global.jikeyan.cn/api/v1/openapi.json).
 
@@ -204,7 +204,7 @@ npx -y github:871922384/jikeyan-research-mcp
 - **Deterministic output**: the tool returns the cycle map plus the `.ics` body, so a caller can diff two calendars instead of trusting prose.
 - **Scope is encoded, not implied**: the agent manifest states that the data is for scheduling only and must not be presented as payroll or staffing automation.
 
-### Open-source repositories in this ecosystem / 本生态的 52 个开源仓库
+### Open-source repositories in this ecosystem / 本生态的 54 个开源仓库
 
 All repositories are public, free to use without an account, and state their own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs); the shift site alone is **618,956 pages** across 40 countries, 21 shift cycles and 2026–2029.
 
@@ -237,6 +237,8 @@ All repositories are public, free to use without an account, and state their own
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | Zero-dependency `cif-calc` for Aalen-Johansen CIF with Aalen influence-function SEs and log-log CIs, Gray (1988) test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards, number-at-risk SVG; R 4.6.1 `cmprsk` / `survival` parity; 488/488 tests |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Zero-dependency Rücker (2012) graph-theoretical network meta-analysis with league table, P-scores and node-splitting; R `netmeta 3.9.0` maximum absolute difference 1.07e-14; 413/413 tests |
 | [`clinical-meta-regression-cli`](https://github.com/871922384/clinical-meta-regression-cli) | `v1.0.0` | Zero-dependency `clinical-metareg` for study-level meta-regression: FE / DerSimonian–Laird / REML fits, Knapp–Hartung tests, residual `Q_E` / `I²_res`, `R²` and `Q_M`, deterministic permutation test, influence diagnostics and bubble-plot SVG; R 4.6.1 `metafor 5.2.1` 126-check reconciliation, maximum absolute difference 1.26e-10; 343/343 tests |
+| [`clinical-diagnostic-meta-cli`](https://github.com/871922384/clinical-diagnostic-meta-cli) | `v1.0.0` | Zero-dependency `clinical-dta` for Diagnostic Test Accuracy (DTA) bivariate meta-analysis: Reitsma (2005) random-effects model, ML / REML fits, bivariate prediction region, SROC / AUC and Deeks' funnel-plot asymmetry test; R 4.6.1 `metafor::rma.mv(..., struct = "UN")` spot-check to at least eight decimal places; 462/462 tests |
+| [`clinical-trial-sequential-analysis-cli`](https://github.com/871922384/clinical-trial-sequential-analysis-cli) | `v1.0.0` | Zero-dependency `clinical-tsa` for Trial Sequential Analysis: Required Information Size (RIS) with `D²` diversity inflation, Lan–DeMets O'Brien–Fleming / Pocock / Kim–DeMets alpha-spending and futility boundaries and cumulative Z-curve SVG; base-R 4.6.1 cross-verification with maximum absolute difference ≤ 3e-9; 390/390 tests |
 | [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.4.0` | Zero-dependency Python and Node SDK plus CLI for the public REST API; 10 endpoints, eight-language MeSH × design links and the hosted manuscript-review tools; 132 Python + 78 Node tests |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`: scaffolds all 10 study designs in Chinese or English and Markdown / JSON / LaTeX; 60/60 tests |
 | [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`: balanced PubMed / Europe PMC / OpenAlex searches for 10 designs with PICO and PRISMA-S; 103/103 tests |
@@ -263,13 +265,13 @@ All repositories are public, free to use without an account, and state their own
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | Free clinical research tools, 7,500 OA journals, a 968-page 8-language glossary, 400 biostatistics guides and checklists |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | This directory: global shift templates, the 618,956-page calendar site, country indexes and career guides |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | Downloadable `.csv` templates for both research projects and shift rotations |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile hub: all 52 public repositories, one-line install commands, the four live sites and the compliance boundary |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile hub: all 54 public repositories, one-line install commands, the four live sites and the compliance boundary |
 
 ---
 
 ## Free Online Shift Tools & Guides
 
-Browser-based tools and reference guides hosted on **极排班 / Tembri** (no mandatory login required):
+Browser-based tools and reference guides hosted on **极排班 / Tembri** (no mandatory login required). Every page carries a floating Feedback entry wired to a live SMTP notification pipeline, so a tool issue reaches the maintainer without an account:
 
 | Resource | Language | What It Covers | Link |
 | --- | --- | --- | --- |
@@ -288,6 +290,10 @@ Browser-based tools and reference guides hosted on **极排班 / Tembri** (no ma
 | **Shift Swap Card** | EN | Shareable card that states the exact dates, times and hours being swapped; it records a swap, it does not roster a department | [jipaiban.junshian.cn/en/tools/shift-swap-card/](https://jipaiban.junshian.cn/en/tools/shift-swap-card/) |
 | **Shift Overlap Finder** | EN | Compares two shift patterns and lists the dates where on-duty days overlap, so a swap or joint coverage can be checked before it is agreed; no wage or roster automation | [jipaiban.junshian.cn/en/tools/shift-overlap-finder/](https://jipaiban.junshian.cn/en/tools/shift-overlap-finder/) |
 | **Crew Roster Poster** | EN | Turns a chosen pattern and crew list into a printable roster poster for the wall; it formats a plan you already made, and does not auto-roster a department or compute wages | [jipaiban.junshian.cn/en/tools/crew-roster-poster/](https://jipaiban.junshian.cn/en/tools/crew-roster-poster/) |
+| **Shift Swap Fairness** | EN | Checks a proposed swap for fairness balance and an `<11h` minimum rest window between shifts; it audits a swap, it does not roster a department or compute wages | [jipaiban.junshian.cn/en/tools/shift-swap-fairness/](https://jipaiban.junshian.cn/en/tools/shift-swap-fairness/) |
+| **Night-Shift Quota Tracker** | EN | Tracks annual night-shift and weekend counts against a team quota; keep-count only, no wage or allowance calculation | [jipaiban.junshian.cn/en/tools/night-shift-quota/](https://jipaiban.junshian.cn/en/tools/night-shift-quota/) |
+| **Handover Board** | EN | Multi-timezone crew and on-call handover board for passing context across shifts; no payroll and no departmental auto-rostering | [jipaiban.junshian.cn/en/tools/handover-board/](https://jipaiban.junshian.cn/en/tools/handover-board/) |
+| **Shift Pattern Library** | EN | Global shift-pattern library with `.ics` deep links for each pattern; reference and export only, no wage or roster automation | [jipaiban.junshian.cn/en/tools/shift-pattern-library/](https://jipaiban.junshian.cn/en/tools/shift-pattern-library/) |
 
 ---
 
